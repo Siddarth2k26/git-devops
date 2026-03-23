@@ -1,3 +1,2 @@
-mkdir git-devops
-cd git-devops
-git init
+Hello devops
+Learning Git
