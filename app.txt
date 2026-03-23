@@ -1,0 +1,3 @@
+mkdir git-devops
+cd git-devops
+git init
